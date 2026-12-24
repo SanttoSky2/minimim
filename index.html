@@ -1,180 +1,78 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MiniMim — um morador vivo na sua tela 🏁</title>
-<meta name="description" content="MiniMim: personagem vivo que mora na tela do celular, passeia por cima dos apps, brinca com objetos e evolui com os seus hábitos. Criado pelo Santto.">
-<meta property="og:title" content="MiniMim — um morador vivo na sua tela">
-<meta property="og:description" content="Ele passeia, olha pra onde você toca, boxeia, pilota, anda de patins e skate — e evolui com você.">
-<meta property="og:image" content="assets/banner-horizontal-1920x1080.jpg">
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MiniMim — um mini você morando na sua tela 🏁</title>
+<meta name="description" content="MiniMim traz uma versão miniatura sua pra dentro do celular, pra despertar sua criatividade e cuidar de você de forma bem alegre e diferente.">
 <style>
-  :root{--fundo:#0a0a0f;--roxo:#8b2fff;--rosa:#ff2e9a;--amarelo:#ffd400;--texto:#f5f1e6;--suave:#b4b4c3}
-  *{box-sizing:border-box} body{margin:0;background:var(--fundo);color:var(--texto);
-    font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55}
-  .faixa{height:6px;background:linear-gradient(90deg,var(--roxo),var(--rosa),var(--amarelo))}
-  main{max-width:920px;margin:0 auto;padding:20px 18px 64px}
-  .logo{display:block;width:min(300px,70%);margin:18px auto 4px}
-  h1{text-align:center;font-size:clamp(28px,6vw,44px);margin:10px 0 6px}
-  .sub{text-align:center;color:var(--suave);font-size:clamp(16px,3.4vw,20px);margin:0 auto 22px;max-width:640px}
-  .banner,.folha{width:100%;border-radius:18px;display:block}
-  .acoes{text-align:center;margin:26px 0 8px}
-  .baixar{display:inline-block;background:linear-gradient(90deg,var(--roxo),var(--rosa));color:#fff;
-    font-size:21px;font-weight:800;text-decoration:none;padding:16px 34px;border-radius:999px;
-    box-shadow:0 8px 30px rgba(139,47,255,.45)}
-  .baixar:active{transform:scale(.98)}
-  .nota{color:var(--suave);font-size:14px;text-align:center}
-  h2{font-size:26px;margin:42px 0 12px;color:var(--amarelo)}
-  .grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
-  .cartao{background:#15151f;border:1px solid #26263a;border-radius:16px;padding:16px}
-  .cartao b{color:#fff}
-  .demo{display:block;width:min(380px,90%);margin:0 auto;border-radius:18px}
-  .capturas{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
-  .capturas img{width:100%;border-radius:14px}
-  ol li{margin:8px 0}
-  label{display:block;margin:14px 0 4px;font-weight:700}
-  input,textarea{width:100%;background:#15151f;color:var(--texto);border:1px solid #33334d;
-    border-radius:12px;padding:12px;font:inherit}
-  .botoes{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
-  button{background:#22223a;color:var(--texto);border:1px solid var(--roxo);border-radius:999px;
-    padding:12px 22px;font:inherit;font-weight:700;cursor:pointer}
-  button.principal{background:var(--roxo);color:#fff}
-  footer{margin-top:52px;text-align:center;color:var(--suave);font-size:14px}
-  .contador{color:var(--amarelo);font-weight:700}
-</style>
-</head>
-<body>
-<div class="faixa"></div>
-<main>
-  <img class="logo" src="assets/logo-minimim.png" alt="Logo MiniMim">
-  <h1>Um morador vivo na sua tela 🏁</h1>
-  <p class="sub">Ele passeia por cima dos aplicativos, olha pra onde você toca,
-  brinca com objetos de verdade e evolui com os seus hábitos.
-  Criado pelo <b>Santto</b>, direto pra você — sem loja, sem conta, sem rastreio.</p>
-
-  <img class="banner" src="assets/banner-horizontal-1920x1080.jpg" alt="MiniMim e seus personagens">
-
-  <div class="acoes">
-    <a class="baixar" id="btnBaixar" href="downloads/minimim-v35.apk" download>⬇️ Baixar o MiniMim v35</a>
-    <p class="nota">Android • arquivo direto (APK) • <span id="tamanho">22 MB</span><br>
-    <span class="contador" id="contador"></span></p>
-  </div>
-
-  <h2>Veja ele vivo</h2>
-  <img class="demo" src="assets/demo-minimim.gif" alt="Demonstração animada do MiniMim">
-
-  <h2>O que ele faz</h2>
-  <div class="grade">
-    <div class="cartao"><b>🥊 Objetos de verdade</b><br>Saco de pancada, cockpit, corda, VR,
-      barra, berimbau, patins e skate surgem na tela — ele para, vai lá e usa.</div>
-    <div class="cartao"><b>👆 Olha pra onde você toca</b><br>Toque nele pra brincar, arraste
-      pra um cantinho, segure pra fazer carinho. Com o teclado aberto, ele sai da frente.</div>
-    <div class="cartao"><b>💜 Botão M Muse</b><br>Um toque no botãozinho junto dele abre o
-      Muse. Produto independente, sem parceria oficial com Muse ou Meta.</div>
-    <div class="cartao"><b>🏠 Presença única</b><br>Apareceu no celular, some do notebook —
-      e vice-versa. Ele mora onde você está, no mesmo Wi-Fi.</div>
-    <div class="cartao"><b>🌱 Evolui com você</b><br>Começa como desenho animado e vai
-      ganhando suas cores, sua rotina e seu jeito com o tempo.</div>
-    <div class="cartao"><b>🔒 Tudo no aparelho</b><br>Toque, luz, rotina e agenda são
-      processados só no seu celular. Sem conta e sem rastreio.</div>
-  </div>
-
-  <h2>Quem pode morar com você</h2>
-  <img class="folha" src="assets/folha-personagens-objetos-1600x1200.jpg"
-       alt="Personagens do MiniMim interagindo com objetos">
-  <p class="nota">Santto capoeirista • Robozinho • Nino • Luna loira • Maya morena •
-  Rubi ruiva • Meu MiniMim — todos com os mesmos hábitos e muita vida.</p>
-
-  <div class="capturas">
-    <img src="assets/01-mora-na-sua-tela.png" alt="MiniMim mora na sua tela">
-    <img src="assets/02-objetos-de-verdade.png" alt="Objetos de verdade">
-    <img src="assets/03-escolha-quem-mora.png" alt="Escolha quem mora com você">
-    <img src="assets/04-percebe-o-momento.png" alt="Ele percebe o momento">
-    <img src="assets/05-presenca-unica.png" alt="Presença única celular e notebook">
-  </div>
-
-  <h2>Como instalar (1 minuto)</h2>
-  <ol>
-    <li>Toque em <b>Baixar o MiniMim v35</b> aqui em cima.</li>
-    <li>Abra o arquivo baixado. Se o Android perguntar, permita
-        <b>instalar aplicativos desconhecidos</b> só pra este arquivo — é porque
-        ele vem direto do criador, sem loja no meio.</li>
-    <li>Abra o MiniMim, escolha quem vai morar com você e siga os passos 1 a 3
-        dentro do app.</li>
-    <li>Volte pra tela inicial e espere uns 10 segundos: o primeiro objeto
-        surge e ele vai usar. 🏁</li>
-  </ol>
-
-  <h2>Conta como foi 💬</h2>
-  <p>Seu retorno é o que faz o MiniMim evoluir. Preenche aqui e manda do jeito
-  que preferir — nada é enviado sozinho.</p>
-  <label for="nome">Seu nome (opcional)</label>
-  <input id="nome" autocomplete="name">
-  <label for="personagem">Quem mora com você?</label>
-  <input id="personagem" placeholder="Robozinho, Luna, Santto capoeirista…">
-  <label for="sorriso">O que te fez sorrir?</label>
-  <textarea id="sorriso" rows="2"></textarea>
-  <label for="aprender">O que ele podia aprender?</label>
-  <textarea id="aprender" rows="2"></textarea>
-  <label for="falha">Algo falhou?</label>
-  <textarea id="falha" rows="2" placeholder="Se sim, conta aqui — print do Diagnóstico do app ajuda muito"></textarea>
-  <div class="botoes">
-    <button class="principal" id="btnCompartilhar">📤 Compartilhar feedback</button>
-    <button id="btnCopiar">📋 Copiar feedback</button>
-    <button id="btnEmail">✉️ Enviar por e-mail</button>
-  </div>
-  <p class="nota" id="avisoFeedback"></p>
-
-  <footer>
-    MiniMim v35 • criado pelo Santto 🏁<br>
-    Produto independente, sem parceria oficial com Muse, Meta, Google ou OpenAI.<br>
-    Arquivo conferível: SHA-256 <span id="hash">0570128f…cd814</span>
-  </footer>
-</main>
-<script>
-  // Contagem honesta: sem servidor, a página só sabe os cliques NESTE
-  // aparelho. A contagem global entra quando o download morar num
-  // serviço com estatística (ver ESTATISTICAS-E-FEEDBACK.md).
-  var chave = "minimim-downloads-neste-aparelho";
-  var n = parseInt(localStorage.getItem(chave) || "0", 10);
-  function mostraContador() {
-    document.getElementById("contador").textContent = n > 0
-      ? "Você já baixou " + n + (n === 1 ? " vez" : " vezes") + " neste aparelho 💜" : "";
-  }
-  mostraContador();
-  document.getElementById("btnBaixar").addEventListener("click", function () {
-    n += 1; localStorage.setItem(chave, String(n)); mostraContador();
-  });
-
-  function textoFeedback() {
-    var v = function (id) { return document.getElementById(id).value.trim(); };
-    return "Oi! Testei o MiniMim v35 🏁\n" +
-      (v("nome") ? "Nome: " + v("nome") + "\n" : "") +
-      "Personagem: " + (v("personagem") || "—") + "\n" +
-      "O que me fez sorrir: " + (v("sorriso") || "—") + "\n" +
-      "O que ele podia aprender: " + (v("aprender") || "—") + "\n" +
-      "Algo falhou? " + (v("falha") || "não") + "\n";
-  }
-  var aviso = document.getElementById("avisoFeedback");
-  document.getElementById("btnCompartilhar").addEventListener("click", function () {
-    var texto = textoFeedback();
-    if (navigator.share) {
-      navigator.share({ title: "Feedback MiniMim v35", text: texto }).catch(function () {});
-    } else {
-      navigator.clipboard.writeText(texto).then(function () {
-        aviso.textContent = "Feedback copiado — cola onde quiser mandar 💜";
-      });
-    }
-  });
-  document.getElementById("btnCopiar").addEventListener("click", function () {
-    navigator.clipboard.writeText(textoFeedback()).then(function () {
-      aviso.textContent = "Feedback copiado — cola onde quiser mandar 💜";
-    });
-  });
-  document.getElementById("btnEmail").addEventListener("click", function () {
-    location.href = "mailto:?subject=" + encodeURIComponent("Feedback MiniMim v35") +
-      "&body=" + encodeURIComponent(textoFeedback());
-  });
-</script>
-</body>
-</html>
+:root{--fundo:#0a0a0f;--roxo:#8b2fff;--rosa:#ff2e9a;--amarelo:#ffd400;--texto:#f5f1e6;--suave:#b4b4c3}
+*{box-sizing:border-box}body{margin:0;background:var(--fundo);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55}
+.faixa{height:6px;background:linear-gradient(90deg,var(--roxo),var(--rosa),var(--amarelo))}
+main{max-width:920px;margin:0 auto;padding:20px 18px 64px}
+.logo{display:block;width:min(300px,70%);margin:18px auto 4px;border-radius:24px}
+h1{text-align:center;font-size:clamp(28px,6vw,44px);margin:10px 0 6px}
+.sub{text-align:center;color:var(--suave);font-size:clamp(16px,3.4vw,20px);margin:0 auto 22px;max-width:680px}
+.banner,.folha,.sim{width:100%;border-radius:18px;display:block}
+.acoes{text-align:center;margin:26px 0 8px}
+.baixar{display:inline-block;background:linear-gradient(90deg,var(--roxo),var(--rosa));color:#fff;font-size:21px;font-weight:800;text-decoration:none;padding:16px 34px;border-radius:999px;box-shadow:0 8px 30px rgba(139,47,255,.45);border:0;cursor:pointer;font-family:inherit}
+.baixar[disabled]{opacity:.65}
+.nota{color:var(--suave);font-size:14px;text-align:center}
+h2{font-size:26px;margin:42px 0 12px;color:var(--amarelo)}
+.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.cartao{background:#15151f;border:1px solid #26263a;border-radius:16px;padding:16px}
+.demo{display:block;width:min(380px,90%);margin:0 auto;border-radius:18px}
+ol li{margin:8px 0}label{display:block;margin:14px 0 4px;font-weight:700}
+input,textarea{width:100%;background:#15151f;color:var(--texto);border:1px solid #33334d;border-radius:12px;padding:12px;font:inherit}
+.botoes{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+button{background:#22223a;color:var(--texto);border:1px solid var(--roxo);border-radius:999px;padding:12px 22px;font:inherit;font-weight:700;cursor:pointer}
+button.principal{background:var(--roxo);color:#fff}
+footer{margin-top:52px;text-align:center;color:var(--suave);font-size:14px;word-break:break-all}
+</style></head><body><div class="faixa"></div><main>
+<img class="logo" src="assets/logo-minimim.webp" alt="Logo MiniMim">
+<h1>Um mini você morando na sua tela 🏁</h1>
+<p class="sub">O MiniMim traz uma <b>versão miniatura sua</b> pra dentro do seu celular,
+pra despertar sua criatividade e cuidar de você de forma bem alegre e diferente.
+Criado pelo <b>Santto</b> — sem loja, sem conta, sem rastreio.</p>
+<img class="banner" src="assets/banner.webp" alt="MiniMim e seus personagens">
+<div class="acoes">
+<a class="baixar" id="btnBaixar" href="downloads/minimim-v42.apk" download>⬇️ Baixar o MiniMim v42</a>
+<p class="nota">Android • arquivo direto (APK) • 30 MB<br><span id="statusDownload"></span></p>
+</div>
+<h2>Veja ele vivo</h2>
+<video class="demo" src="assets/demo-minimim.mp4" autoplay muted loop playsinline controls aria-label="Demonstração animada do MiniMim"></video>
+<h2>O que ele faz</h2><div class="grade">
+<div class="cartao"><b>🥊 Objetos de verdade</b><br>Saco de pancada, cockpit, corda, VR, barra, berimbau, patins e skate surgem na tela — ele para, vai lá e usa. Um objeto por vez.</div>
+<div class="cartao"><b>🎬 Percebe o momento</b><br>Vídeo ele assiste junto, música ele dança, teclado ele observa sem cobrir tecla, rede social ele some — e o botão na borda chama ele de volta.</div>
+<div class="cartao"><b>🤖 Menu de IAs em dois toques</b><br>Dois toques nele abrem o menu pra escolher Muse, ChatGPT ou Gemini. Produto independente, sem parceria oficial.</div>
+<div class="cartao"><b>🏠 Presença única</b><br>Apareceu no celular, some do notebook — e vice-versa, viajando com salto, queda, giro ou portal, sem fala. Mesmo personagem e pet nos dois.</div>
+<div class="cartao"><b>🌱 Hábitos e rotina seus</b><br>Você ensina seus hábitos e horários; ele cria a rotina dele a partir da sua e evolui com você, aprendendo só no aparelho.</div>
+<div class="cartao"><b>🔒 Segurança e privacidade</b><br>Selo de microfone e câmera ativos, contexto só por categoria, sem ler conteúdo privado. Sem conta e sem rastreio.</div>
+</div>
+<h2>Quem pode morar com você</h2>
+<img class="folha" src="assets/personagens.webp" alt="Personagens do MiniMim">
+<p class="nota">Criador capoeirista • Nino • Robozinho • Kkzinha • Yasmin • Yara • Solzinho • Meu MiniMim — com pet gato malhado ou Shih Tzu acompanhando.</p>
+<img class="sim" src="assets/simulacao-v42.webp" alt="MiniMim v42: barra de manômetros e viagem entre aparelhos">
+<h2>Como instalar (1 minuto)</h2><ol>
+<li>Toque em <b>Baixar o MiniMim v42</b> aqui em cima .</li>
+<li>Abra o arquivo baixado. Se o Android perguntar, permita <b>instalar aplicativos desconhecidos</b> só pra este arquivo — ele vem direto do criador, sem loja no meio.</li>
+<li>Abra o MiniMim, escolha quem vai morar com você, o pet e seus hábitos.</li>
+<li>Volte pra tela inicial: ele passeia, percebe o momento e o primeiro objeto surge. 🏁</li></ol>
+<h2>Conta como foi 💬</h2>
+<p>Seu retorno faz o MiniMim evoluir. Nada é enviado sozinho.</p>
+<label for="nome">Seu nome (opcional)</label><input id="nome" autocomplete="name">
+<label for="personagem">Quem mora com você?</label><input id="personagem" placeholder="Robozinho, Yara, Solzinho…">
+<label for="sorriso">O que te fez sorrir?</label><textarea id="sorriso" rows="2"></textarea>
+<label for="aprender">O que ele podia aprender?</label><textarea id="aprender" rows="2"></textarea>
+<label for="falha">Algo falhou?</label><textarea id="falha" rows="2" placeholder="Print do Diagnóstico do app ajuda muito"></textarea>
+<div class="botoes"><button class="principal" id="btnCompartilhar">📤 Compartilhar feedback</button>
+<button id="btnCopiar">📋 Copiar feedback</button><button id="btnEmail">✉️ Enviar por e-mail</button></div>
+<p class="nota" id="avisoFeedback"></p>
+<footer>MiniMim v42 • criado pelo Santto 🏁<br>Produto independente, sem parceria oficial com Muse, Meta, Google ou OpenAI.<br>SHA-256 do APK: c8b05c157960090b2bb528dca347e80cedbae13033142047d991ddb63c1ef27c</footer>
+</main><script>
+function textoFeedback(){var v=function(id){return document.getElementById(id).value.trim()};
+ return "Oi! Testei o MiniMim v42 🏁\n"+(v("nome")?"Nome: "+v("nome")+"\n":"")+"Personagem: "+(v("personagem")||"—")+"\nO que me fez sorrir: "+(v("sorriso")||"—")+"\nO que ele podia aprender: "+(v("aprender")||"—")+"\nAlgo falhou? "+(v("falha")||"não")+"\n"}
+var aviso=document.getElementById("avisoFeedback");
+document.getElementById("btnCompartilhar").addEventListener("click",function(){var t=textoFeedback();
+ if(navigator.share){navigator.share({title:"Feedback MiniMim v42",text:t}).catch(function(){})}
+ else{navigator.clipboard.writeText(t).then(function(){aviso.textContent="Feedback copiado 💜"})}});
+document.getElementById("btnCopiar").addEventListener("click",function(){navigator.clipboard.writeText(textoFeedback()).then(function(){aviso.textContent="Feedback copiado 💜"})});
+document.getElementById("btnEmail").addEventListener("click",function(){location.href="mailto:?subject="+encodeURIComponent("Feedback MiniMim v42")+"&body="+encodeURIComponent(textoFeedback())});
+</script></body></html>
